@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turu-uuringu lähteülesanne (3)"
+  short_description: "Koosta turu-uuringu lähteülesanne ja lühike küsimustik"
+  default_prompt: "Use $turu-uuringu-lahteulesanne to draft the market research brief and a short questionnaire."

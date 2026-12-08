@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turu ja lahenduste kaardistus (2)"
+  short_description: "Allikapõhine turu- ja lahenduste kaardistus riikide kaupa"
+  default_prompt: "Use $turu-ja-pakkujate-kaardistus to map who offers solutions to our problem, per country, with sources."

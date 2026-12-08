@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.30/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.30",
+  "version": "0.9.1",
+  "id": "2988f20c-6242-5e4a-b4a5-40dc4430b5a2",
+  "developer": {
+    "name": "",
+    "websiteUrl": "https://kasulik.ai/",
+    "privacyUrl": "https://kasulik.ai/",
+    "termsOfUseUrl": "https://kasulik.ai/"
+  },
+  "name": {
+    "short": "Innovatsioonihanke AI-agent",
+    "full": "Innovatsioonihanke AI-agent (põhiversioon)"
+  },
+  "description": {
+    "short": "Põhiversioon v0.9.1 – iga töövoog eraldi oskusena, töötab Copilot Chatis.",
+    "full": "Põhiversioon v0.9.1 – iga töövoog eraldi oskusena, töötab Copilot Chatis.\nAitab avaliku sektori spetsialistil liikuda probleemist turuinfo, turu-uuringu kava, riskide ja koondprotokollini ning hanke alusdokumendini. Agent koostab mustandeid; otsused teeb hankija. Kui see versioon sinu asutuses ei tööta (nt Microsoft Purview Information Barriers), kasuta varuversiooni."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#221b18",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "innovatsioonihanke-agent-laiendatud",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

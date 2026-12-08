@@ -1,0 +1,4 @@
+interface:
+  display_name: "Turu-uuringu koondprotokoll (5)"
+  short_description: "Koonda turu-uuringu tegelikud vastused protokolliks"
+  default_prompt: "Use $turu-uuringu-koondprotokoll to compile the market research responses into a summary protocol."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Probleemipõhine hanke alusdokument (6)"
+  short_description: "Koosta probleemipõhise hanke alusdokumendi mustand"
+  default_prompt: "Use $probleemipohine-hanke-alusdokument to draft the problem-based procurement document."

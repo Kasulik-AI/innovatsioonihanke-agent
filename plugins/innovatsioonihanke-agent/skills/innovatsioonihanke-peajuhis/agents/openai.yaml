@@ -1,0 +1,4 @@
+interface:
+  display_name: "Innovatsioonihanke peajuhis"
+  short_description: "Hoia innovatsioonihanke töövoogude järjekord ja ühised reeglid"
+  default_prompt: "Use $innovatsioonihanke-peajuhis to guide this public-sector innovation procurement case through the six workflows."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Probleemi sõnastamine (1)"
+  short_description: "Sõnasta probleem nii, et lahendus poleks ette antud"
+  default_prompt: "Use $probleemi-sonastamine to help me state the problem without prescribing a solution."

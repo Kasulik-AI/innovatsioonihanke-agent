@@ -1,0 +1,61 @@
+# Innovatsioonihanke AI-agent
+
+Avatud (Apache-2.0) oskuste pakett, mis aitab avaliku sektori spetsialistil ette valmistada innovatsioonihanget: probleemi sõnastamisest turu-uuringu ja riskideni ning probleemipõhise hanke alusdokumendi mustandini. Agent koostab mustandeid, otsused teeb hankija, õigusküsimused kinnitab jurist.
+
+Üks sisu, kolm paigaldusviisi. Praegune versioon: **0.9.1**.
+
+## Kellele
+
+Hankijatele ja hankespetsialistidele asutustes, kes tahavad kasutada AI-assistenti hanke ettevalmistuses ja kellel on juurdepääs vähemalt ühele: Claude, ChatGPT/Codex või Microsoft 365 Copilot.
+
+## Mis sees on
+
+Seitse oskust (`plugins/innovatsioonihanke-agent/skills/`):
+
+| Oskus | Töö |
+|---|---|
+| `innovatsioonihanke-peajuhis` | töövoogude järjekord, vastuse kuju, tähised, Kontrolli plokk |
+| `probleemi-sonastamine` | 1. probleem ilma etteantud lahenduseta |
+| `turu-ja-pakkujate-kaardistus` | 2. allikapõhine turukaardistus riikide kaupa |
+| `turu-uuringu-lahteulesanne` | 3. lähteülesanne ja lühike küsimustik |
+| `innovatsioonihanke-riskid` | 4. tõendipõhine riskide tabel |
+| `turu-uuringu-koondprotokoll` | 5. tegelike vastuste koondamine |
+| `probleemipohine-hanke-alusdokument` | 6. alusdokumendi mustand |
+
+Põhireeglid: ei leiuta nimesid, hindu ega turuosaliste vastuseid; puuduv info märgitakse `[hankija määrab]`, `[kontrollimata]` või `[täitmata]`; õigusväited kannavad rida „Kes kinnitab:“; iga tulemuse järel on lühike Kontroll.
+
+## Paigaldus
+
+### Claude (Claude Code, Cowork, Claude Chat)
+
+1. Claude Code: `claude plugin marketplace add kasulik-ai/innovatsioonihanke-agent` (Coworkis: Add marketplace ja vali repo).
+2. `claude plugin install innovatsioonihanke-agent@innovatsioonihanke-agent`
+3. Kontrolli, et seitse oskust on nimekirjas, ja alusta lausega „Aita mul innovatsioonihanke probleem sõnastada“. Claude Chatis laadi oskuste kaustad üles jaotises Skills.
+
+### OpenAI (ChatGPT, Codex)
+
+1. ChatGPT: lisa pluginate seadetes turuplats URL-iga `https://github.com/kasulik-ai/innovatsioonihanke-agent` ja paigalda plugin. Codex: `codex plugin marketplace add kasulik-ai/innovatsioonihanke-agent`.
+2. Kontrolli, et seitse oskust on nimekirjas.
+3. Alusta: `Use $innovatsioonihanke-peajuhis to start a new innovation procurement case.` Üksikasjad: [chatgpt/README.md](chatgpt/README.md).
+
+### Microsoft 365 Copilot
+
+1. IT-administraator: admin.cloud.microsoft, Agents, Upload (või Update) ja ZIP kaustast `copilot/`.
+2. Määra kasutajad või grupid; uusi õiguseid ei vajata.
+3. Kasutaja leiab agendi Copilot Chati agentide loendist. Üksikasjad: [copilot/README.md](copilot/README.md).
+
+## Versioonimine
+
+Semantiline versioon (`MAJOR.MINOR.PATCH`), üks number kõigile platvormidele; muudatused on failis [CHANGELOG.md](CHANGELOG.md). Uuendamine: `claude plugin marketplace update innovatsioonihanke-agent`. Tagasipööramine: paigalda eelmine git-tag. ZIP-i kontrollsumma: [SHA256SUMS](SHA256SUMS).
+
+Kontroll enne väljalaset: `python3 scripts/validate.py`.
+
+## Piirangud
+
+- Agent on tehisintellekt ja võib eksida; kontrolli allikaid ja kuupäevi. Ära kleebi konfidentsiaalset ega isikuandmeid.
+- Platvormide avalikesse kataloogidesse vastuvõtmist ei garanteerita.
+- Sisu on eestikeelne.
+
+## Litsents
+
+Apache-2.0, vt [LICENSE](LICENSE) ja [NOTICE](NOTICE).

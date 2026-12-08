@@ -1,0 +1,4 @@
+interface:
+  display_name: "Riskid (4)"
+  short_description: "Koosta tõendipõhine innovatsioonihanke riskide tabel"
+  default_prompt: "Use $innovatsioonihanke-riskid to draft the risk table for our innovation procurement."
