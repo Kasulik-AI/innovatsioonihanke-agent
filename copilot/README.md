@@ -3,9 +3,15 @@
 Kaust sisaldab Copiloti deklaratiivse agendi põhiversiooni v0.9.1.
 
 - `EIS-innovatsioonihanke-agent-pohiversioon-v0.9.1.zip`: valmis paigalduspakett (kontrollsumma failis `../SHA256SUMS`).
+- `oskused/`: kuus iseseisvat isiklikku oskust (ZIP ja SKILL.md), vt [oskused/README.md](oskused/README.md).
 - `source/`: ZIP-i lahtipakitud sisu (`manifest.json`, `declarativeAgent.json`, kuus oskust, ikoonid).
 
-## Paigaldus (IT-administraator)
+## Paigaldus kahel viisil
+
+**Isiklikud oskused** (ainult Microsoft Copilot Premium): vt [oskused/README.md](oskused/README.md).
+
+**Täisagent administraatori kaudu:**
+
 
 1. Ava admin.cloud.microsoft ja mine jaotisse Agents.
 2. Vali Upload (uue agendi lisamine) või Update (olemasoleva uuendamine) ning lae üles ZIP-fail.

@@ -83,6 +83,17 @@ else:
         if zskills != EXPECTED_SKILLS - {"innovatsioonihanke-peajuhis"}:
             err(f"zip skills unexpected: {sorted(zskills)}")
 
+# 1b. personal skill zips
+oskused = sorted((ROOT / "copilot/oskused").glob("*.zip"))
+if len(oskused) != 6:
+    err(f"copilot/oskused: expected 6 zips, found {len(oskused)}")
+for zp in oskused:
+    with zipfile.ZipFile(zp) as z:
+        if z.namelist() != ["SKILL.md"]:
+            err(f"{zp.name}: must contain exactly SKILL.md at root, got {z.namelist()}")
+    if hashlib.sha256(zp.read_bytes()).hexdigest() not in (ROOT / "SHA256SUMS").read_text(encoding="utf-8"):
+        err(f"SHA256SUMS missing {zp.name}")
+
 # 2. skills
 found = {p.name for p in SKILLS.iterdir() if p.is_dir()}
 if found != EXPECTED_SKILLS:

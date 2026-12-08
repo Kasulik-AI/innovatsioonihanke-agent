@@ -26,23 +26,30 @@ Põhireeglid: ei leiuta nimesid, hindu ega turuosaliste vastuseid; puuduv info m
 
 ## Paigaldus
 
-### Claude (Claude Code, Cowork, Claude Chat)
+Repo on avalik: `Kasulik-AI/innovatsioonihanke-agent`.
 
-1. Claude Code: `claude plugin marketplace add kasulik-ai/innovatsioonihanke-agent` (Coworkis: Add marketplace ja vali repo).
-2. `claude plugin install innovatsioonihanke-agent@innovatsioonihanke-agent`
-3. Kontrolli, et seitse oskust on nimekirjas, ja alusta lausega „Aita mul innovatsioonihanke probleem sõnastada“. Claude Chatis laadi oskuste kaustad üles jaotises Skills.
+### Claude
+
+- **claude.ai** (kõik plaanid): Customize, Plugins (claude.ai/customize/plugins), Add, Add marketplace ja sisesta `Kasulik-AI/innovatsioonihanke-agent`. Seejärel paigalda plugin `innovatsioonihanke-agent`.
+- **Claude Code:**
+  1. `claude plugin marketplace add Kasulik-AI/innovatsioonihanke-agent`
+  2. `claude plugin install innovatsioonihanke-agent@innovatsioonihanke-agent`
+- Kontrolli, et seitse oskust on nimekirjas, ja alusta lausega „Aita mul innovatsioonihanke probleem sõnastada“.
 
 ### OpenAI (ChatGPT, Codex)
 
-1. ChatGPT: lisa pluginate seadetes turuplats URL-iga `https://github.com/kasulik-ai/innovatsioonihanke-agent` ja paigalda plugin. Codex: `codex plugin marketplace add kasulik-ai/innovatsioonihanke-agent`.
-2. Kontrolli, et seitse oskust on nimekirjas.
-3. Alusta: `Use $innovatsioonihanke-peajuhis to start a new innovation procurement case.` Üksikasjad: [chatgpt/README.md](chatgpt/README.md).
+- **ChatGPT:** GitHubi turuplatsi impordib tööruumi administraator: Admin Console, Plugins, Add, Import marketplace, allikaks repo URL `https://github.com/Kasulik-AI/innovatsioonihanke-agent`. Kasutajad paigaldavad plugina seejärel jaotisest Plugins oma tööruumi vahekaardilt. Üksikkasutajale otsest URL-teed dokumentatsioon ei näita.
+- **Codex CLI:** `codex plugin marketplace add https://github.com/Kasulik-AI/innovatsioonihanke-agent`
+- Alusta: `Use $innovatsioonihanke-peajuhis to start a new innovation procurement case.` Üksikasjad: [chatgpt/README.md](chatgpt/README.md).
 
 ### Microsoft 365 Copilot
 
-1. IT-administraator: admin.cloud.microsoft, Agents, Upload (või Update) ja ZIP kaustast `copilot/`.
-2. Määra kasutajad või grupid; uusi õiguseid ei vajata.
-3. Kasutaja leiab agendi Copilot Chati agentide loendist. Üksikasjad: [copilot/README.md](copilot/README.md).
+Kaks teed:
+
+1. **Isiklikud oskused** (ainult Microsoft Copilot Premium, mitte Basic): Copilot Chatis Agents, More agents, rippmenüü nupu Add kõrval, Upload skill. Lae üles ZIP kaustast [copilot/oskused/](copilot/oskused/). Alusta oskusega `probleemi-sonastamine`.
+2. **Täisagent administraatori kaudu:** IT-administraator laeb admin.cloud.microsoft jaotises Agents üles ZIP-i kaustast `copilot/`, määrab kasutajad või grupid. Kasutaja leiab agendi Copilot Chati agentide loendist.
+
+Üksikasjad: [copilot/README.md](copilot/README.md).
 
 ## Versioonimine
 

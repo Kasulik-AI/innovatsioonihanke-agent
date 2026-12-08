@@ -2,6 +2,12 @@
 
 Versioonid järgivad semantilist versioonimist. Kõik platvormid (Claude, OpenAI, Copilot) kannavad sama versiooninumbrit.
 
+## 0.9.1 dokumentatsioon (09.12.2026)
+
+- Paigaldusteed parandatud ametlike juhendite järgi: Claude (claude.ai Customize, Plugins, Add marketplace ja Claude Code), ChatGPT (turuplatsi impordib tööruumi administraator), Codex CLI (täis-URL), Copilot (kaks teed). Repo on avalik, aegunud märkused eemaldatud.
+- Copiloti isiklikud oskused: kuus iseseisvat oskust (ZIP ja SKILL.md) kaustas `copilot/oskused/`, ainult Copilot Premium. Ehitab `copilot/oskused/build.py` kaustast `plugins/`.
+- Versioon jääb 0.9.1, kaustas `plugins/` sisu ei muudetud.
+
 ## 0.9.1
 
 - Esimene mitmeplatvormiline pakett. Sisu põhineb Copiloti agendi põhiversioonil v0.9.1 (sama juhised ja kuus töövoo-oskust).
