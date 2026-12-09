@@ -2,7 +2,7 @@
 
 Avatud (Apache-2.0) oskuste pakett, mis aitab avaliku sektori spetsialistil ette valmistada innovatsioonihanget: probleemi sõnastamisest turu-uuringu ja riskideni ning probleemipõhise hanke alusdokumendi mustandini. Agent koostab mustandeid, otsused teeb hankija, õigusküsimused kinnitab jurist.
 
-Üks sisu, kolm paigaldusviisi. Praegune versioon: **0.9.1**.
+Üks sisu, kolm paigaldusviisi. Praegune versioon: **2.0.0**.
 
 ## Kellele
 

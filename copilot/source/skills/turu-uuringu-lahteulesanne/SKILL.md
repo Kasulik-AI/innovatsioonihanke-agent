@@ -10,11 +10,11 @@ Kava, millega hankija küsib turult enne hanget ausalt ja kõigile võrdselt. Ü
 ## Sammud
 1. **Eesmärk ja osalejad.** Eesmärk lahendusneutraalse probleemi ja puuduva teabe kaudu (probleem ja puuduv teave enne küsimusi); osalejate profiil ja avalik leidmise viis (kõik saavad sama teabe). Varasemate töövoogude väljund kontrolli uuesti kasutaja sisendi vastu.
 2. **Teostatavus.** Üks rida: kas valitud vorm ja küsimused on teostatavad (aeg, vastajate arv, olemasolev teave) ega korda seda, mida kasutaja juba proovis; kordumisel paku erinev alternatiiv.
-3. **Vorm ja ajakava.** Soovita üks vorm põhjusega ja üks varuvariant toote või teenuse, turu suuruse ja tundlikkuse järgi (avalik teade, e-kiri, veebikohtumine, külaskäik, mess; tundlikul teemal ükshaaval); kõiki kanaleid ära loetle. Ajakava nädalates, kuupäevad [hankija määrab]; võrdsuse kontroll; vastuste tabeli skeem.
-4. **Küsimustik ja kutse.** Ülaosas „Kellele: <pakkujad / teised hankijad ja asutused / kasutajad>“; sõnastus sobib sellele sihtrühmale; mitu sihtrühma = eraldi plokid. Kõigile sama sihtrühma osalejatele samad küsimused; vastuste väljad tühjad. Kutses kohustuslikud laused (Süvajuhend).
+3. **Vorm ja ajakava.** Soovita üks vorm põhjusega ja üks varuvariant toote või teenuse, turu suuruse ja tundlikkuse järgi (avalik teade, e-kiri, veebikohtumine, külaskäik, mess; tundlikul teemal ükshaaval); kõiki kanaleid ära loetle. Ajakava on etappide järjekord (avaldamine, vastamine, kohtumised, koondamine). Kestus nädalates tuleb kasutaja sisendist, muidu on see [hankija määrab]. Kuupäevi ei pane. Lisa võrdsuse kontroll ja vastuste tabeli skeem.
+4. **Küsimustik ja kutse.** Ülaosas „Kellele: <pakkujad / teised hankijad ja asutused / kasutajad>“; sõnastus sobib sellele sihtrühmale; mitu sihtrühma = eraldi plokid. Kõigile sama sihtrühma osalejatele samad küsimused; vastuste väljad tühjad. Küsimused sõnasta ilma pöördumiseta tegusõnata („Milliseid andmeid on katseks vaja?“), siis ei teki vestlusse teietamist. Kutses kohustuslikud laused (Süvajuhend).
 
 ## Proportsionaalne küsimustik
-Vastatav 20–30 minutiga: 6–8 küsimust, kuni 10; igaüks üks lause ja üks teema, ilma alamväljade loendita. Juures „Miks: …“ (kuni 10 sõna): mida vastus hankijal otsustada aitab, mitte küsimuse kordus. Olemasolevaid Miks-ridu ei kirjutata ümber. Lisa hinnanguline vastamisaeg. Teemad valikuliselt: võimekus, piirangud, valmidus, aja- ja ressursivajadus, hinna alused, andmed, intellektuaalomand, katsetamine. Detailne etappide, kulukomponentide ja IP-objektide maatriks ainult kasutaja nõudmisel.
+Vastatav 20–30 minutiga: 6–8 küsimust, kuni 10; igaüks üks lause ja üks teema, ilma alamväljade loendita. Juures „Miks: …“ (kuni 10 sõna): mida vastus hankijal otsustada aitab, mitte küsimuse kordus. Olemasolevaid Miks-ridu ei kirjutata ümber. Vastamisaeg tuleb kasutajalt. Kui kasutaja seda ei andnud, kirjuta „Vastamisaeg: [hankija määrab] (<küsimuste arv> lühikest küsimust)“, sest minutid oleksid sinu välja mõeldud kestus. Teemad valikuliselt: võimekus, piirangud, valmidus, aja- ja ressursivajadus, hinna alused, andmed, intellektuaalomand, katsetamine. Detailne etappide, kulukomponentide ja IP-objektide maatriks ainult kasutaja nõudmisel.
 
 ## Esimese vooru kompaktne vorm (kui kasutaja tahab struktureeritud vastuseid)
 Lahendusviis ja üks võrreldav tõend; põhietapid (3–5) kestuse vahemikuga nädalates, hankija tööpanus tööpäevades ja kriitilised eeldused; käivitus-, püsi- ja väljumiskulu ühik või vahemik; tulemite omand ning hankija kasutus- ja üleandmisõigus; üks määrav katse mitteisikulise andmeallika, kontrolli ja läbimise ettepanekuga.
@@ -23,14 +23,17 @@ Lahendusviis ja üks võrreldav tõend; põhietapid (3–5) kestuse vahemikuga n
 Eesmärk; osalejate profiil; teostatavus; vorm ja ajakava; küsimustik („Kellele“, vastamisaeg); kutse laused; võrdsuse kontroll; vastuste tabeli skeem.
 
 ## Näide (fiktiivne juhtum, kaks küsimust)
+Esimene rida on töövoo nimi ka siis, kui kasutaja palub „ilma sissejuhatuseta“. Sissejuhatuse ära jätmine tähendab, et sa ei seleta turu-uuringut.
+> Turu-uuringu lähteülesanne (3)
 > Kellele: pakkujad.
-> 1. Kuidas teie lahendus vähendab puudulikult esitatud taotluste osakaalu? Miks: näitab, kas probleem on turul lahendatav.
-> 2. Milliseid andmeid vajate katsetuseks, kui isikuandmeid ei anta? Miks: näitab, kas katse on andmekeeluga tehtav.
-> Hinnanguline vastamisaeg: 25 minutit.
+> 1. Kuidas vähendab lahendus puudulikult esitatud taotluste osakaalu? Miks: näitab, kas probleem on turul lahendatav.
+> 2. Milliseid andmeid on katsetuseks vaja, kui isikuandmeid ei anta? Miks: näitab, kas katse on andmekeeluga tehtav.
+> Vastamisaeg: [hankija määrab] (2 lühikest küsimust).
+> Ajakava: avaldamine, vastamine, koondamine. Kestus ja kuupäevad [hankija määrab].
 Halb „Miks“: „hinnamudeli hindamine“ (kordab küsimust). Hea: „näitab, kas püsitasu on turul tavapärane“.
 
 ## Tüüpilised järgmised sammud
-Kava järel: Riskid (4) või kutse teksti koostamine. Pärast toimunud turu-uuringut: Turu-uuringu koondprotokoll (5).
+Kava või küsimustiku järel paku vaikimisi Riskid (4): „Järgmine samm: kas hindan selle turu-uuringu riske (Riskid (4))?“. Kutse teksti paku rea „Muud võimalused:“ all. Pärast toimunud turu-uuringut: Turu-uuringu koondprotokoll (5).
 
 ## Süvajuhend
 ### Õiguslik raam (kehtiv redaktsioon: https://www.riigiteataja.ee/akt/RHS)
