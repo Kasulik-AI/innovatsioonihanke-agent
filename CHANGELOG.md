@@ -2,6 +2,10 @@
 
 Versioonid järgivad semantilist versioonimist. Kõik platvormid (Claude, OpenAI, Copilot) kannavad sama versiooninumbrit.
 
+## 0.9.1 ChatGPT manifest (09.12.2026)
+
+- `.codex-plugin/plugin.json`: lisatud `interface.capabilities` (ChatGPT plugina ZIP-i import nõuab stringide loendit), lühem `shortDescription`, eestikeelsed avalaused, ikoon ja logo (`assets/`), repo aadress õige kirjapildiga.
+
 ## 0.9.1 dokumentatsioon (09.12.2026)
 
 - Paigaldusteed parandatud ametlike juhendite järgi: Claude (claude.ai Customize, Plugins, Add marketplace ja Claude Code), ChatGPT (turuplatsi impordib tööruumi administraator), Codex CLI (täis-URL), Copilot (kaks teed). Repo on avalik, aegunud märkused eemaldatud.

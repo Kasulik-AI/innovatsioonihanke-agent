@@ -5,17 +5,39 @@
   "author": {
     "name": "Pernimo Solutions OÜ / Kasulik AI"
   },
-  "homepage": "https://github.com/kasulik-ai/innovatsioonihanke-agent",
-  "repository": "https://github.com/kasulik-ai/innovatsioonihanke-agent",
+  "homepage": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
+  "repository": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
   "license": "Apache-2.0",
-  "keywords": ["hange", "innovatsioonihange", "avalik-sektor", "eesti", "agent-skills"],
+  "keywords": [
+    "hange",
+    "innovatsioonihange",
+    "avalik-sektor",
+    "eesti",
+    "agent-skills"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Innovatsioonihanke AI-agent",
-    "shortDescription": "Innovatsioonihanke ettevalmistuse töövood eesti keeles",
+    "shortDescription": "Innovatsioonihanke töövood",
     "longDescription": "Peajuhis ja kuus töövoogu: probleemi sõnastamine, turu kaardistus, turu-uuringu lähteülesanne, riskid, koondprotokoll ja probleemipõhise hanke alusdokument. Agent koostab mustandeid, otsused teeb hankija.",
     "developerName": "Pernimo Solutions OÜ / Kasulik AI",
     "category": "Productivity",
-    "defaultPrompt": ["Use $innovatsioonihanke-peajuhis to start a new innovation procurement case."]
+    "defaultPrompt": [
+      "Aita mul innovatsioonihanke probleem sõnastada.",
+      "Kaardista turg ja lahendused minu probleemile.",
+      "Tee riskide tabel Exceli failina."
+    ],
+    "capabilities": [
+      "Probleemi sõnastamine",
+      "Turu ja lahenduste kaardistus",
+      "Turu-uuringu lähteülesanne",
+      "Riskide tabel",
+      "Turu-uuringu koondprotokoll",
+      "Probleemipõhine hanke alusdokument"
+    ],
+    "websiteURL": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
+    "brandColor": "#0000F0",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
   }
 }

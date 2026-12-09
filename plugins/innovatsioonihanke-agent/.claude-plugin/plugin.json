@@ -5,8 +5,14 @@
   "author": {
     "name": "Pernimo Solutions OÜ / Kasulik AI"
   },
-  "homepage": "https://github.com/kasulik-ai/innovatsioonihanke-agent",
-  "repository": "https://github.com/kasulik-ai/innovatsioonihanke-agent",
+  "homepage": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
+  "repository": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
   "license": "Apache-2.0",
-  "keywords": ["hange", "innovatsioonihange", "avalik-sektor", "eesti", "agent-skills"]
+  "keywords": [
+    "hange",
+    "innovatsioonihange",
+    "avalik-sektor",
+    "eesti",
+    "agent-skills"
+  ]
 }
