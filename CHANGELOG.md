@@ -2,6 +2,10 @@
 
 Versioonid järgivad semantilist versioonimist. Kõik platvormid (Claude, OpenAI, Copilot) kannavad sama versiooninumbrit.
 
+## 0.9.1 ChatGPT paigaldus (09.12.2026)
+
+- ChatGPT soovitatud tee on nüüd töölauarakenduse Add marketplace (kasutaja lisab ise). Admini import ja ZIP jäävad varuteeks.
+
 ## 0.9.1 ChatGPT manifest (09.12.2026)
 
 - `.codex-plugin/plugin.json`: lisatud `interface.capabilities` (ChatGPT plugina ZIP-i import nõuab stringide loendit), lühem `shortDescription`, eestikeelsed avalaused, ikoon ja logo (`assets/`), repo aadress õige kirjapildiga.

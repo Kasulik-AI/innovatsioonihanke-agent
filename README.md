@@ -38,7 +38,8 @@ Repo on avalik: `Kasulik-AI/innovatsioonihanke-agent`.
 
 ### OpenAI (ChatGPT, Codex)
 
-- **ChatGPT:** GitHubi turuplatsi impordib tööruumi administraator: Admin Console, Plugins, Add, Import marketplace, allikaks repo URL `https://github.com/Kasulik-AI/innovatsioonihanke-agent`. Kasutajad paigaldavad plugina seejärel jaotisest Plugins oma tööruumi vahekaardilt. Üksikkasutajale otsest URL-teed dokumentatsioon ei näita.
+- **ChatGPT töölauarakendus (soovitatud):** Plugins, Marketplace, Add marketplace, allikaks `Kasulik-AI/innovatsioonihanke-agent`. Seejärel paigalda plugin. Turuplatsi kaudu jõuavad uued versioonid sinuni samast allikast.
+- **Kogu tööruum:** administraator impordib sama repo (Admin, Plugins, Import marketplace). ChatGPT sünkroonib seda iga päev.
 - **Codex CLI:** `codex plugin marketplace add https://github.com/Kasulik-AI/innovatsioonihanke-agent`
 - Alusta: `Use $innovatsioonihanke-peajuhis to start a new innovation procurement case.` Üksikasjad: [chatgpt/README.md](chatgpt/README.md).
 
