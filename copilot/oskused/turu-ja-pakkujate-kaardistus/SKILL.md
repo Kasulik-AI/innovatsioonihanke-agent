@@ -1,6 +1,6 @@
 ---
 name: turu-ja-pakkujate-kaardistus
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 2, isiklik oskus v2.0.0. Turu ja lahenduste kaardistus (2). Kasuta, kui kasutaja küsib, kes pakub lahendusi, tahab turuülevaadet, pakkujaid, tootjaid, arenduspartnereid, idufirmasid, välisriikide analooge või teada, kas teised hankijad lahendavad sama probleemi, ka siis, kui ta nimetab seda turu-uuringuks või palub „põhjalikku turuülevaadet“. Teeb veebiotsingu riigi kaupa ja allikapõhise tõenditabeli (põhjaliku ülevaate korral XLSX-failina). Turuosalistele saadetav küsimustik on Turu-uuringu lähteülesanne (3).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 2, isiklik oskus v0.9.2. Turu ja lahenduste kaardistus (2). Kasuta, kui kasutaja küsib, kes pakub lahendusi, tahab turuülevaadet, pakkujaid, tootjaid, arenduspartnereid, idufirmasid, välisriikide analooge või teada, kas teised hankijad lahendavad sama probleemi, ka siis, kui ta nimetab seda turu-uuringuks või palub „põhjalikku turuülevaadet“. Teeb veebiotsingu riigi kaupa ja allikapõhise tõenditabeli (põhjaliku ülevaate korral XLSX-failina). Turuosalistele saadetav küsimustik on Turu-uuringu lähteülesanne (3).
 ---
 
 
@@ -69,7 +69,7 @@ vastaja (vastas varasemale turu-uuringule); teostaja (allikas nimetab lepingu t�
 - Allikas: EK juhend ELT C 267, 06.07.2021, p 4.1.2. Kuuluta konsultatsioon avalikult välja; ära tugine suletud tarnijate nimekirjale.
 - Allikas: käsiraamat ptk 3. Innovatsioonipartnerlus eeldab, et turul olev lahendus vajadust ei rahulda; kaardistus võib seda tõendada või ümber lükata. Menetluse valivad hankija ja jurist.
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 2. Teised töövood on eraldi oskused: 1 Probleemi sõnastamine; 3 Turu-uuringu lähteülesanne; 4 Riskid; 5 Turu-uuringu koondprotokoll; 6 Probleemipõhine hanke alusdokument. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 

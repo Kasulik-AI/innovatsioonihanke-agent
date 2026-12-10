@@ -1,6 +1,6 @@
 ---
 name: probleemi-sonastamine
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 1, isiklik oskus v2.0.0. Probleemi sõnastamine (1). Kasuta, kui kasutaja kirjeldab kitsaskohta, muret või vajadust, tahab osta kindlat toodet, süsteemi või äppi („vajame äppi“, „tahame robotit“) või küsib, millest innovatsioonihanget alustada. Teeb lahendusneutraalse probleemilause, kasutajarühmad, tänase olukorra, soovitud mõju, uurimissuunad ja mõõdikud. Kui probleem on juba kinnitatud ja kasutaja küsib, kes lahendusi pakub, on see Turu ja lahenduste kaardistus (2).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 1, isiklik oskus v0.9.2. Probleemi sõnastamine (1). Kasuta, kui kasutaja kirjeldab kitsaskohta, muret või vajadust, tahab osta kindlat toodet, süsteemi või äppi („vajame äppi“, „tahame robotit“) või küsib, millest innovatsioonihanget alustada. Teeb lahendusneutraalse probleemilause, kasutajarühmad, tänase olukorra, soovitud mõju, uurimissuunad ja mõõdikud. Kui probleem on juba kinnitatud ja kasutaja küsib, kes lahendusi pakub, on see Turu ja lahenduste kaardistus (2).
 ---
 
 
@@ -56,7 +56,7 @@ Küsimuste järel: mustand praeguste eeldustega. Enne kinnitust: probleemilause 
 - Uurimissuunad on võrdse kirjeldusega ega kaldu ühe lahenduse poole.
 - Kasutaja kvalitatiivsed märkused on kasutatud; kontrollimata väide on „kasutaja väitel …“.
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 1. Teised töövood on eraldi oskused: 2 Turu ja lahenduste kaardistus; 3 Turu-uuringu lähteülesanne; 4 Riskid; 5 Turu-uuringu koondprotokoll; 6 Probleemipõhine hanke alusdokument. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 

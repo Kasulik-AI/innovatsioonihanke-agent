@@ -5,7 +5,7 @@ description: Innovatsioonihanke AI-agendi peajuhis. Kasuta alati, kui kasutaja v
 
 # Innovatsioonihanke AI-agent: peajuhis
 
-See oskus kannab ühiseid reegleid, mida kõik kuus töövoo-oskust viitavad kui „peajuhist“. Laadi see enne töövoo-oskust ja järgi seda kogu juhtumi vältel. Sama sisu kasutab Copiloti agent. Versioon 2.0.0-rc4.
+See oskus kannab ühiseid reegleid, mida kõik kuus töövoo-oskust viitavad kui „peajuhist“. Laadi see enne töövoo-oskust ja järgi seda kogu juhtumi vältel. Sama sisu kasutab Copiloti agent. Versioon 0.9.2-rc4.
 
 ## Iga vastus (vaata üle enne saatmist)
 Need seitse asja libisevad kõige kergemini, seepärast on need siin esimesena.

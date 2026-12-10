@@ -18,12 +18,12 @@ Allikas: learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/build-cop
 
 | Töövoog | ZIP |
 |---|---|
-| 1. Probleemi sõnastamine | `probleemi-sonastamine-v2.0.0.zip` |
-| 2. Turu ja lahenduste kaardistus | `turu-ja-pakkujate-kaardistus-v2.0.0.zip` |
-| 3. Turu-uuringu lähteülesanne | `turu-uuringu-lahteulesanne-v2.0.0.zip` |
-| 4. Riskid | `innovatsioonihanke-riskid-v2.0.0.zip` |
-| 5. Turu-uuringu koondprotokoll | `turu-uuringu-koondprotokoll-v2.0.0.zip` |
-| 6. Probleemipõhine hanke alusdokument | `probleemipohine-hanke-alusdokument-v2.0.0.zip` |
+| 1. Probleemi sõnastamine | `probleemi-sonastamine-v0.9.2.zip` |
+| 2. Turu ja lahenduste kaardistus | `turu-ja-pakkujate-kaardistus-v0.9.2.zip` |
+| 3. Turu-uuringu lähteülesanne | `turu-uuringu-lahteulesanne-v0.9.2.zip` |
+| 4. Riskid | `innovatsioonihanke-riskid-v0.9.2.zip` |
+| 5. Turu-uuringu koondprotokoll | `turu-uuringu-koondprotokoll-v0.9.2.zip` |
+| 6. Probleemipõhine hanke alusdokument | `probleemipohine-hanke-alusdokument-v0.9.2.zip` |
 
 Alusta oskusega `probleemi-sonastamine`. Järgmised töövood kasutavad sama juhtumi kinnitatud väljundeid.
 

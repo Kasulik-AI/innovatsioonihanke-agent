@@ -10,7 +10,7 @@ from pathlib import Path
 REPO = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
 SRC = REPO / "plugins/innovatsioonihanke-agent/skills"
 OUT = Path(__file__).resolve().parent
-VERSION = "2.0.0"
+VERSION = "0.9.2"
 
 WORKFLOWS = [  # (kaust, number, nimi, vajab veebiotsingut)
     ("probleemi-sonastamine", 1, "Probleemi sõnastamine", False),

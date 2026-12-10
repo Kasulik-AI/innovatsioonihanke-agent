@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "innovatsioonihanke-agent",
-  "version": "2.0.0",
+  "version": "0.9.2",
   "description": "Innovatsioonihanke AI-agent: Agent Skills pakett avaliku sektori innovatsioonihanke ettevalmistuseks. Claude (Code, Cowork, Chat), OpenAI (Codex, ChatGPT) ja Microsoft Copilot.",
   "owner": {
     "name": "Pernimo Solutions OÜ / Kasulik AI"
@@ -12,7 +12,7 @@
       "source": "./plugins/innovatsioonihanke-agent",
       "description": "Seitse oskust: peajuhis ja kuus töövoogu (probleem, turukaardistus, lähteülesanne, riskid, koondprotokoll, alusdokument). Eestikeelne, mustandite tase, otsustab hankija.",
       "category": "productivity",
-      "version": "2.0.0"
+      "version": "0.9.2"
     }
   ]
 }

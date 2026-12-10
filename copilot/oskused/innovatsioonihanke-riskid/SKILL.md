@@ -1,6 +1,6 @@
 ---
 name: innovatsioonihanke-riskid
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 4, isiklik oskus v2.0.0. Riskid (4). Kasuta, kui kasutaja küsib innovatsioonihanke riske, riskide tabelit või riskikaarte, riskide maandamist või ennetust, mis võib valesti minna või kas plaan on liiga riskantne. Koostab tõendipõhise riskide loendi (risk, tõend, tõenäosus, mõju, ennetus, varajane märguanne, vastutajaroll, järelkontroll), soovi korral XLSX-failina, ja uuendab seda. Hanke alusdokumendi koostamine on Probleemipõhine hanke alusdokument (6).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 4, isiklik oskus v0.9.2. Riskid (4). Kasuta, kui kasutaja küsib innovatsioonihanke riske, riskide tabelit või riskikaarte, riskide maandamist või ennetust, mis võib valesti minna või kas plaan on liiga riskantne. Koostab tõendipõhise riskide loendi (risk, tõend, tõenäosus, mõju, ennetus, varajane märguanne, vastutajaroll, järelkontroll), soovi korral XLSX-failina, ja uuendab seda. Hanke alusdokumendi koostamine on Probleemipõhine hanke alusdokument (6).
 ---
 
 
@@ -62,7 +62,7 @@ Tühi koondprotokolli mall (5), kuhu turu-uuringu vastused lisada; kui turu-uuri
 ### Organisatsioonilised riskid
 Allikas: käsiraamat ptk 1. Lepi asutuses kokku, millised riskid on aktsepteeritavad ja kuidas kulud kaetakse. Planeeri tähtaegadesse lisaaega.
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 4. Teised töövood on eraldi oskused: 1 Probleemi sõnastamine; 2 Turu ja lahenduste kaardistus; 3 Turu-uuringu lähteülesanne; 5 Turu-uuringu koondprotokoll; 6 Probleemipõhine hanke alusdokument. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 

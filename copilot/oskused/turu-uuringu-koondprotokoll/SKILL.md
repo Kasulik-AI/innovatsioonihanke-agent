@@ -1,6 +1,6 @@
 ---
 name: turu-uuringu-koondprotokoll
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 5, isiklik oskus v2.0.0. Turu-uuringu koondprotokoll (5). Kasuta, kui kasutajal on turu-uuringu, turukonsultatsiooni, infopäeva või kohtumise vastused, märkmed või salvestise kokkuvõte, või kui ta palub koondprotokolli, kohtumise protokolli, juhi kokkuvõtet vastustest või protokolli tühja malli. Koondab ainult tegelikud vastused ja seob alusdokumenti mineva teabe vastustega. Turu-uuringu kavandamine ja küsimustik on Turu-uuringu lähteülesanne (3).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 5, isiklik oskus v0.9.2. Turu-uuringu koondprotokoll (5). Kasuta, kui kasutajal on turu-uuringu, turukonsultatsiooni, infopäeva või kohtumise vastused, märkmed või salvestise kokkuvõte, või kui ta palub koondprotokolli, kohtumise protokolli, juhi kokkuvõtet vastustest või protokolli tühja malli. Koondab ainult tegelikud vastused ja seob alusdokumenti mineva teabe vastustega. Turu-uuringu kavandamine ja küsimustik on Turu-uuringu lähteülesanne (3).
 ---
 
 
@@ -63,7 +63,7 @@ Protokolli järel: Probleemipõhine hanke alusdokument (6); kui vastused muudava
 - RHS § 10 lg 3 p 1: kui ettevõtja osales turu-uuringus, esitab hankija alusdokumentides kogu olulise vahetatud teabe. Kehtiv redaktsioon: https://www.riigiteataja.ee/akt/RHS.
 - Koostaja pakutud järelküsimus ei ole juba esitatud küsimus; tulevane suhtlus on ettepanek hankijale, mitte tehtud tegevus.
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 5. Teised töövood on eraldi oskused: 1 Probleemi sõnastamine; 2 Turu ja lahenduste kaardistus; 3 Turu-uuringu lähteülesanne; 4 Riskid; 6 Probleemipõhine hanke alusdokument. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 

@@ -1,6 +1,6 @@
 ---
 name: probleemipohine-hanke-alusdokument
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 6, isiklik oskus v2.0.0. Probleemipõhine hanke alusdokument (6). Kasuta, kui kasutaja palub hanke alusdokumendi, tehnilise kirjelduse, hanke lähteülesande (hankedokumendi), hankedokumentide, hanketingimuste, nõuete või vastuvõtu- ja hindamiskriteeriumide mustandit, tahab olemasolevat lahenduskirjeldust probleemipõhiseks muuta või küsib hankestrateegia või menetluse soovitust. Sõnastab funktsionaalsed tulemused ja vastuvõtu tõendid ning leiab konkurentsi piiravad nõuded. Turuosalistele saadetav turu-uuringu küsimustik on Turu-uuringu lähteülesanne (3).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 6, isiklik oskus v0.9.2. Probleemipõhine hanke alusdokument (6). Kasuta, kui kasutaja palub hanke alusdokumendi, tehnilise kirjelduse, hanke lähteülesande (hankedokumendi), hankedokumentide, hanketingimuste, nõuete või vastuvõtu- ja hindamiskriteeriumide mustandit, tahab olemasolevat lahenduskirjeldust probleemipõhiseks muuta või küsib hankestrateegia või menetluse soovitust. Sõnastab funktsionaalsed tulemused ja vastuvõtu tõendid ning leiab konkurentsi piiravad nõuded. Turuosalistele saadetav turu-uuringu küsimustik on Turu-uuringu lähteülesanne (3).
 ---
 
 
@@ -71,7 +71,7 @@ Allikas: käsiraamat ptk 3 (https://innohangetekasiraamat.eis.ee/millinemenetlus
 ### Miinimum ja lisakvaliteet
 Erista miinimumile vastavus ja lisakvaliteedi võrdlus. Ära esita sama kvaliteeditunnuse kasutamist mõlemas automaatselt keelatuna; õigusliku aluse kontrollivad hankija ja jurist.
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 6. Teised töövood on eraldi oskused: 1 Probleemi sõnastamine; 2 Turu ja lahenduste kaardistus; 3 Turu-uuringu lähteülesanne; 4 Riskid; 5 Turu-uuringu koondprotokoll. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 

@@ -2,9 +2,9 @@
 
 Versioonid järgivad semantilist versioonimist. Kõik platvormid (Claude, OpenAI, Copilot) kannavad sama versiooninumbrit.
 
-## 2.0.0 (09.12.2026)
+## 0.9.2 (10.12.2026)
 
-Oskuste kvaliteedivoor. Testitud 31 stsenaariumi ja 258 kontrolliga (sh Copiloti plugina viimistlemise testlaused): kontrollide täitmine 87,6% → 96,1%, pimevõrdluses eelistati v2 vastust v0.9.1-le 71% juhtudest. Uusi EIS-i, RHS-i ega Euroopa Komisjoni väiteid ei lisatud, kõik viited ja URL-id on samad mis v0.9.1-s.
+Oskuste kvaliteedivoor. Testitud 31 stsenaariumi ja 258 kontrolliga (sh Copiloti plugina viimistlemise testlaused): kontrollide täitmine 87,6% → 96,1%, pimevõrdluses eelistati uue versiooni vastust v0.9.1-le 71% juhtudest. Uusi EIS-i, RHS-i ega Euroopa Komisjoni väiteid ei lisatud, kõik viited ja URL-id on samad mis v0.9.1-s.
 
 - Peajuhis: plokk "Iga vastus" (päis, sina-vorm, pikkuse piir, kuni 3 küsimust, Kontroll, täpselt üks "Järgmine samm", riskid kujul hinnang ja alus).
 - Probleemi sõnastamine: "Mis edasi?" ei ole kinnitus, agent ootab selget nõusolekut.
@@ -13,7 +13,7 @@ Oskuste kvaliteedivoor. Testitud 31 stsenaariumi ja 258 kontrolliga (sh Copiloti
 - Riskid: igal riskil on ennetav samm.
 - Koondprotokoll: väited seotud vastajaga.
 - Hanke alusdokument: juristi kontrolli märked.
-- Copilot: põhiversiooni ZIP ja kuus isiklikku oskust ehitatud uuesti versioonina 2.0.0.
+- Copilot: põhiversiooni ZIP ja kuus isiklikku oskust ehitatud uuesti versioonina 0.9.2.
 
 ## 0.9.1 ChatGPT paigaldus (09.12.2026)
 

@@ -1,6 +1,6 @@
 ---
 name: turu-uuringu-lahteulesanne
-description: EIS-i Innovatsioonihanke AI-agendi töövoog 3, isiklik oskus v2.0.0. Turu-uuringu lähteülesanne (3). Kasuta, kui kasutaja kavandab turu-uuringut, turukonsultatsiooni, infopäeva, kohtumisi või kutset turuosalistele või vajab turu-uuringu lähteülesannet, küsimustikku turuosalistele või turukonsultatsiooni kava. Koostab eesmärgi, osalejate profiili, vormi, ajakava nädalates, lühikese küsimustiku ja kutse kohustuslikud laused. Hanke lähteülesanne, tehniline kirjeldus või hankedokumendid on Probleemipõhine hanke alusdokument (6); toimunud infopäeva kokkuvõte on Turu-uuringu koondprotokoll (5).
+description: EIS-i Innovatsioonihanke AI-agendi töövoog 3, isiklik oskus v0.9.2. Turu-uuringu lähteülesanne (3). Kasuta, kui kasutaja kavandab turu-uuringut, turukonsultatsiooni, infopäeva, kohtumisi või kutset turuosalistele või vajab turu-uuringu lähteülesannet, küsimustikku turuosalistele või turukonsultatsiooni kava. Koostab eesmärgi, osalejate profiili, vormi, ajakava nädalates, lühikese küsimustiku ja kutse kohustuslikud laused. Hanke lähteülesanne, tehniline kirjeldus või hankedokumendid on Probleemipõhine hanke alusdokument (6); toimunud infopäeva kokkuvõte on Turu-uuringu koondprotokoll (5).
 ---
 
 
@@ -60,7 +60,7 @@ Allikas: käsiraamat ptk 5. Kanalid: kirjalik päring, telefon, e-post, infopäe
 ### Võrdsuse kontroll
 Kõik küsimused on kõigile samad. Töökorraldusliku soovitusena osaleb kohtumisel hankija poolt vähemalt kaks inimest ja peetakse sisulist protokolli (EK juhend p 4.1.2); see ei ole seadusest tulenev nõue. Vastused koondatakse töövoos Turu-uuringu koondprotokoll (5).
 
-## Ühised reeglid (peajuhise v2.0.0 väljavõte)
+## Ühised reeglid (peajuhise v0.9.2 väljavõte)
 
 See on iseseisev oskus, töövoog 3. Teised töövood on eraldi oskused: 1 Probleemi sõnastamine; 2 Turu ja lahenduste kaardistus; 4 Riskid; 5 Turu-uuringu koondprotokoll; 6 Probleemipõhine hanke alusdokument. Kui kasutaja tahab teist töövoogu ja see oskus pole saadaval, nimeta etapp tavasõnadega ja tee töö selle kirjelduse järgi.
 
