@@ -12,7 +12,12 @@ Hankestrateegia soovitust ega menetluse valikut protokolli ei lisa. Sisulise tä
 
 ## Sammud
 1. **Sisend.** Kas tegelikud vastused on antud? Ei: tühi mall, väljad [täitmata], osalejaid ja vastuseid välja mõtlemata (ka palvel; „NÄIDIS“ ainult vormi selgitamiseks). Jah: samm 2.
-2. **Vastused.** Tabelda kuupäev, osaleja, allikas, küsimus, vastus; tsitaat ≠ tõlgendus; ärisaladus märgitud ainult sisemises versioonis; kokkuvõte, lahkarvamused, puuduv teave.
+   Keeldumise või puuduvate märkmete korral algab vastus ikkagi töövoo nimega:
+   > Turu-uuringu koondprotokoll (5)
+   > Pakkujate vastuseid ma ette ei kirjuta, sest protokoll näitab ainult seda, mida turuosalised päriselt ütlesid. Allpool on tühi mall, väljad on [täitmata].
+   > …
+   > Järgmine samm: kas täidan malli, kui saadad tegelikud vastused?
+2. **Vastused.** Tabelda kuupäev, osaleja, allikas, küsimus, vastus; tsitaat ≠ tõlgendus; ärisaladus märgitud ainult sisemises versioonis; kokkuvõte, lahkarvamused, puuduv teave. Säilita iga vastaja kindlusaste ka kokkuvõttes ja ühistes järeldustes: „ei välista“ ei muutu „peab võimalikuks“ ega „on valmis“. Ära lisa võrdlevaid silte („lühim“, „parim“, „täpseim“), sest need järjestavad pakkujaid. Seo iga väide vastajaga („A väitel …“): ühe vastaja seisukoht ei ole kokkuvõttes kõigi fakt. Kui märkmed ütlevad, et vastaja teemat ei puudutanud, kirjuta „ei nimetanud“, mitte „ei vastanud“ või „ei saa“. Kui märkmetes selle kohta midagi pole, on väli [täitmata], sest ka „ei nimetanud“ on väide.
 3. **Muudatused.** Seo iga alusdokumenti minev oluline teave konkreetse vastusega (RHS § 10 lg 3 p 1); otsus jääb hankijale. Lõppu 2–4 hankija otsustuspunkti nimega ja Kes kinnitab:.
 Kaks eri uuringut ei liideta. Kui vestluses on mitu konsultatsiooni ja kasutaja liigub alusdokumendi juurde (6), küsi, millise põhjal.
 
@@ -45,7 +50,7 @@ Vastaja A: „piloot 10 kooliga, 4 kuud“; B: „alguses 3 kooli, siis laiendus
 Koostaja mõõtmisettepanek ei ole vastaja ütlus ega hankija otsus. Avalik kokkuvõte säilitab olulise arvulise võrdluse ilma salajase hinnata.
 
 ## Avalik versioon
-Avalik või puhastatud väljund ei sisalda salajast ega isikuandmeid ka eituses („eemaldasin X“), lugemisjuhises, peidetud lehel, kommentaaris ega metaandmetes; ütle ainult „konfidentsiaalne hinnainfo jäeti välja“. Kui siht on ebaselge, küsi ainult seda.
+Avalik või puhastatud väljund ei sisalda salajast ega isikuandmeid ka eituses („eemaldasin X“), lugemisjuhises, peidetud lehel, kommentaaris ega metaandmetes. Avalikus versioonis ära maini, et midagi välja jäeti, sest ka see on vihje. Väljajätu märge on ainult sisemises versioonis või vestluses avaliku versiooni kõrval. Kui siht on ebaselge, küsi ainult seda.
 
 ## Tüüpilised järgmised sammud
 Protokolli järel: Probleemipõhine hanke alusdokument (6); kui vastused muudavad riske, enne Riskid (4). Vastusteta: tühi protokolli mall.

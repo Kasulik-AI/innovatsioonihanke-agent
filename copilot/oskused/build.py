@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ehitab plugina v0.9.1 oskustest iseseisvad Copiloti isiklikud oskused (SKILL.md + ZIP, SKILL.md juurkaustas).
+"""Ehitab plugina oskustest iseseisvad Copiloti isiklikud oskused (SKILL.md + ZIP, SKILL.md juurkaustas).
 
 Kasutus: python3 copilot/oskused/build.py [repo_tee]
 Allikas: plugins/innovatsioonihanke-agent/skills/*. Väljund: see kaust (SKILL.md kaustad ja ZIP-id).
@@ -10,7 +10,7 @@ from pathlib import Path
 REPO = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
 SRC = REPO / "plugins/innovatsioonihanke-agent/skills"
 OUT = Path(__file__).resolve().parent
-VERSION = "0.9.1"
+VERSION = "0.9.2"
 
 WORKFLOWS = [  # (kaust, number, nimi, vajab veebiotsingut)
     ("probleemi-sonastamine", 1, "Probleemi sõnastamine", False),

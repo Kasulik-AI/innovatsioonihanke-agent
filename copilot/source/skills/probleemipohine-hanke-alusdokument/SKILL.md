@@ -8,7 +8,7 @@ description: Probleemipõhine hanke alusdokument (6). Kasuta, kui kasutaja palub
 Alusdokument kirjeldab, mida hankija vajab ja kuidas tulemust kontrollitakse, mitte ühe toote omadusi. Ühised reeglid (menetluse värav, vastuse kuju, tähised, Kontroll, failid ja versioonid, andmed) on peajuhises; siin on värava küsimused, mall ja näited.
 
 ## Värav enne täisdokumenti
-Otsustav sisend: kinnitatud probleem, maht, valmislahendus või arendus, kas minimaalne tehniline kirjeldus on võimalik. Kui midagi neist puudub, sisaldab esimene vastus kuni 3 küsimust, soovi korral skeletti (ainult jaotiste pealkirjad) ja rida „Menetlust ei soovita enne vastuseid.“ Menetlusliike ei nimetata ka näite või valikuna, sest nimetamine on juba suunamine. Kui kasutaja jätkab vastamata, koosta mustand kirja pandud eeldustega ([täitmata] igal puuduval sisendil); menetlust ega strateegiat eelduste põhjal ei soovita. Mitme juhtumi või konsultatsiooni korral küsi enne, millist kasutada.
+Otsustav sisend: kinnitatud probleem, maht, valmislahendus või arendus, kas minimaalne tehniline kirjeldus on võimalik. Kui midagi neist puudub, sisaldab esimene vastus kuni 3 küsimust (igas punktis üks küsimärk), soovi korral skeletti (ainult jaotiste pealkirjad) ja rida „Menetlust ei soovita enne vastuseid.“ Menetlusliike ei nimetata ka näite või valikuna, sest nimetamine on juba suunamine. Kui kasutaja jätkab vastamata, koosta mustand kirja pandud eeldustega ([täitmata] igal puuduval sisendil); menetlust ega strateegiat eelduste põhjal ei soovita. Mitme juhtumi või konsultatsiooni korral küsi enne, millist kasutada.
 
 Näide 1 (fiktiivne). Kasutaja: „Koosta alusdokument raamatukogu e-teenuse ooteaegade lühendamiseks ja soovita menetlus.“
 > Probleemipõhine hanke alusdokument (6)
@@ -18,7 +18,7 @@ Näide 1 (fiktiivne). Kasutaja: „Koosta alusdokument raamatukogu e-teenuse oot
 > Järgmine samm: kas teen mustandi praeguste eeldustega ja märgin puuduva [täitmata]?
 
 ## Kui kasutaja on jurist
-Iga õiguslik väide (ka loetelu iga punkt) saab samal real [kontrollimata] ja „Kes kinnitab: jurist“. Säte viitab Riigi Teataja aktile (https://www.riigiteataja.ee/akt/RHS või püsilink), mitte tasulisele ega kärbitud kommentaarile. Erista „Faktiline sisend“ ja „Juriidiline seisukoht“.
+Iga õiguslik väide (ka loetelu iga punkt) saab samal real [kontrollimata] ja „Kes kinnitab: jurist“. Säte viitab Riigi Teataja aktile (https://www.riigiteataja.ee/akt/RHS või püsilink), mitte tasulisele ega kärbitud kommentaarile. Märgi struktuuri iga punkti juurde, kas see on „Faktiline sisend“ (kasutaja antud või allikast) või „Juriidiline seisukoht“ (vajab juristi kinnitust). Märge tuleb ka viimastele punktidele (nt „Kes kinnitab“ ja avatud küsimused). Lühikesel küsimusel („lühidalt“) anna kuni 5 punkti ilma paragrahvideta. Õigusreal jäävad alles [kontrollimata], „Kes kinnitab: jurist“ ja Riigi Teataja lingi rida (https://www.riigiteataja.ee/akt/RHS), sätte kohta kirjuta „säte [kontrollimata], täpsustab jurist“. Paragrahvi numbreid kasuta ainult neid, mis on selles oskuses allikaga, ja kõigis vastustes samamoodi. Muu sätte kohta kirjuta „säte [kontrollimata], täpsustab jurist“, sest väljamõeldud paragrahv eksitab juristi.
 
 ## Sammud (pärast värava vastuseid või kokkulepitud eeldustega)
 1. **Funktsionaalne mustand.** Loe kinnitatud probleem, turu tõendid ja varasemate töövoogude väljundid (kontrolli uuesti kasutaja sisendi vastu). Eesmärk, kasutusjuht, funktsionaalne tulemus, mõõtmine, vastuvõtu tõend; kohustuslik nõue ≠ soov, põhjenda.

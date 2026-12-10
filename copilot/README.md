@@ -1,8 +1,8 @@
 # Microsoft 365 Copilot
 
-Kaust sisaldab Copiloti deklaratiivse agendi põhiversiooni v0.9.1.
+Kaust sisaldab Copiloti deklaratiivse agendi põhiversiooni v0.9.2.
 
-- `EIS-innovatsioonihanke-agent-pohiversioon-v0.9.1.zip`: valmis paigalduspakett (kontrollsumma failis `../SHA256SUMS`).
+- `EIS-innovatsioonihanke-agent-pohiversioon-v0.9.2.zip`: valmis paigalduspakett (kontrollsumma failis `../SHA256SUMS`).
 - `oskused/`: kuus iseseisvat isiklikku oskust (ZIP ja SKILL.md), vt [oskused/README.md](oskused/README.md).
 - `source/`: ZIP-i lahtipakitud sisu (`manifest.json`, `declarativeAgent.json`, kuus oskust, ikoonid).
 

@@ -14,7 +14,10 @@ Riskiloend, mis põhineb ainult kasutaja sisendil ja allikatel: hinnang ilma alu
 4. **Ennetus.** Igal kaardil samad väljad samas järjekorras: nimetus ja tõend; Tõenäosus; Mõju; Ennetus koos varajase märguandega; vajadusel vastutajaroll ja järelkontroll.
 5. **Kontroll.** Riskiloendi järel peajuhise Kontroll, ka liitkäigus („tee X, siis edasi“); rida 2 nimetab riskid, mille hinnang ootab infot.
 
-Vestluses 3–5 otsustavat riski; täistabel kuni 8 riski, ülejäänud ühe reaga.
+Vestluses näita 3–5 otsustavat riski täiskaardina ja igal kaardil on Ennetus. Kui nimetad veel riske, pane need pealkirja „Teised võimalikud riskid (kaart tegemata):“ alla ja anna igaühele lühike ennetus, nt „pakkumusi ei tule – ennetus: piisav vastamistähtaeg“. Lisarisk on sündmus ja tagajärg („lugejate andmed lekivad katses“), mitte teema („isikuandmed“). Märksõna ilma ennetuseta ei aita hankijat, siis jäta see pigem ära. Ära nummerda neid koos kaartidega ega luba pealkirjas rohkem kaarte, kui teed. Täistabelis (fail) on kuni 8 riski.
+
+## Lühivorm (palvel „üks lause iga kohta“ või juhile)
+Sama kuju on peajuhise „Iga vastus“ punktis 7, et see kehtiks ka siis, kui see oskus pole laaditud. Iga risk on üks lause, milles on risk, tõenäosus või mõju kujul „hinnang: <tase> – alus: …“ või „hindamata – vajab: …“ ja lühike ennetus, ilma eraldi „Ennetus:“ reata. Näide: „Andmed ei sobi katseks (mõju hinnang: kõrge – alus: B nõuab enne andmekvaliteedi hindamist), ennetus: hinda andmeid enne katset.“ Ära lisa fakte, mida sisendis polnud.
 
 ## Tabel ja fail
 - Veerud: riskinimi, tõend, tõenäosus, mõju, ennetus, varajane märguanne, vastutajaroll, järelkontroll, staatus, muudetud. Mõõtmata väärtus: „NÄIDIS – ei ole mõõdetud“; sünteetilist baasi ei esitata tõendina.
@@ -22,6 +25,7 @@ Vestluses 3–5 otsustavat riski; täistabel kuni 8 riski, ülejäänud ühe rea
 - Uuendusel (peajuhise „Failid“): muuda ainult parandusest puudutatud ridu ja lahtreid; mõjutatud reas lisa uus info olemasolevale ja eemalda vana sisu (nt „hindamata – vajab: …“) ainult siis, kui parandus sellele vastab. Rida ei kirjutata ümber: tõend ja ennetus saavad lisanduse, mitte asenduse; vana tekst, mis siiski kaob, on „eemaldatud“. Veerg „Muudetud“ = v<N>, varasemad v-märked jäävad; „Staatus“ = uus või muudetud. „Mis muutus“ nimetab riskid nimeliselt, ka lehtedel „Otsused“ ja „Juhtum“.
 
 ## Näide (fiktiivne, kaks riskikaarti)
+> Riskid (4)
 > 1. Töötajad ei kasuta uut ruumibroneerimise lahendust. Tõend: kasutaja väitel jäi 2024. aasta sarnane tööriist kasutamata.
 > Tõenäosus: hinnang: kõrge – alus: kasutaja väitel jäi sarnane tööriist kasutamata.
 > Mõju: hinnang: keskmine – alus: kasutuseta jääb ruumide topeltbroneerimine alles, kuid töö ei peatu.
