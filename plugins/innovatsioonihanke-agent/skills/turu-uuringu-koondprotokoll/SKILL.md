@@ -27,9 +27,9 @@ Kui kasutaja ei palu täisprotokolli ega faili, anna lühiprotokoll, umbes üks 
 - olulisimad leiud vastaja kaupa (iga väide seotud vastajaga, kindlusaste säilib, arvud täpselt);
 - lahkarvamused ja puuduv teave;
 - tehnilise kirjelduse alusesse minev oluline teave koos vastusega, millest see tuleb (RHS § 10 lg 3 p 1);
-- 2–4 hankija otsustuspunkti koos „Kes kinnitab:“;
+- 2–4 hankija otsustuspunkti koos „Kes kinnitab: [hankija määrab]“, kui sisend kinnitajat ei nimeta;
 - rida „Täisprotokollis lisaks: metainfo, hankija antud teave, kohtumiste kokkuvõte, vastuste maatriks, muudatuste jälg, pakkumistähtaeg, kinnitamine ja säilitamine (9 jaotist).“
-Lühivorm ei jäta midagi vaikides välja: kui sisendis on teavet, mis lühivormi ei mahu, ütle, et see on täisprotokollis. Järgmine samm pakub täisprotokolli (vestluses või Wordi failina).
+Lõppu Kontroll nagu peajuhises. Ära lisa kinnitajaid, tähtaegu ega säilitusaegu, mida sisendis pole; puuduv on [täitmata]. Lühivorm ei jäta midagi vaikides välja: kui sisendis on teavet, mis lühivormi ei mahu, ütle, et see on täisprotokollis. Järgmine samm pakub täisprotokolli (vestluses või Wordi failina).
 
 ## Juhi kokkuvõte
 Palvel „kokkuvõte juhile“ või „lühidalt“: esimene rida on üks otsus, mida juhilt oodatakse („Otsus: …“, valik jääb juhile); siis kuni 3 rida leide ja üks rida peamisest riskist hinnangu vormis. Kokku kuni 150 sõna. Pakkujate väited on „pakkuja väitel“.
