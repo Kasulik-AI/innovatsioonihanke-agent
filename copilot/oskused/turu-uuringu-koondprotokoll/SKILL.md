@@ -19,12 +19,12 @@ Hankestrateegia soovitust ega menetluse valikut protokolli ei lisa. Sisulise tä
    > …
    > Järgmine samm: kas täidan malli, kui saadad tegelikud vastused?
 2. **Vastused.** Tabelda kuupäev, osaleja, allikas, küsimus, vastus; tsitaat ≠ tõlgendus; ärisaladus märgitud ainult sisemises versioonis; kokkuvõte, lahkarvamused, puuduv teave. Säilita iga vastaja kindlusaste ka kokkuvõttes ja ühistes järeldustes: „ei välista“ ei muutu „peab võimalikuks“ ega „on valmis“. Ära lisa võrdlevaid silte („lühim“, „parim“, „täpseim“), sest need järjestavad pakkujaid. Seo iga väide vastajaga („A väitel …“): ühe vastaja seisukoht ei ole kokkuvõttes kõigi fakt. Kui märkmed ütlevad, et vastaja teemat ei puudutanud, kirjuta „ei nimetanud“, mitte „ei vastanud“ või „ei saa“. Kui märkmetes selle kohta midagi pole, on väli [täitmata], sest ka „ei nimetanud“ on väide.
-3. **Muudatused.** Seo iga alusdokumenti minev oluline teave konkreetse vastusega (RHS § 10 lg 3 p 1); otsus jääb hankijale. Lõppu 2–4 hankija otsustuspunkti nimega ja Kes kinnitab:.
-Kaks eri uuringut ei liideta. Kui vestluses on mitu konsultatsiooni ja kasutaja liigub alusdokumendi juurde (6), küsi, millise põhjal.
+3. **Muudatused.** Seo iga tehnilise kirjelduse alusesse (hanke alusdokumenti) minev oluline teave konkreetse vastusega (RHS § 10 lg 3 p 1); otsus jääb hankijale. Lõppu 2–4 hankija otsustuspunkti nimega ja Kes kinnitab:.
+Kaks eri uuringut ei liideta. Kui vestluses on mitu konsultatsiooni ja kasutaja liigub tehnilise kirjelduse aluse juurde (6), küsi, millise põhjal.
 
 ## Lühiprotokoll (vaikimisi)
-Kui kasutaja ei palu täisprotokolli ega faili, anna lühiprotokoll, umbes üks ekraanitäis (kuni umbes 250 sõna):
-- esimene rida „Turu-uuringu koondprotokoll – lühivorm“; üks metainfo rida (kuupäev, teema, osalejate arv; puuduv [täitmata]);
+Kui kasutaja ei palu täisprotokolli ega faili, anna lühiprotokoll, umbes üks ekraanitäis (kuni umbes 200 sõna):
+- töövoo nime järel rida „Lühivorm“; üks metainfo rida (kuupäev, teema, osalejate arv; puuduv [täitmata]);
 - olulisimad leiud vastaja kaupa (iga väide seotud vastajaga, kindlusaste säilib, arvud täpselt);
 - lahkarvamused ja puuduv teave;
 - tehnilise kirjelduse alusesse minev oluline teave koos vastusega, millest see tuleb (RHS § 10 lg 3 p 1);
@@ -44,7 +44,7 @@ Esimene rida: „Turu-uuringu koondprotokoll – tööversioon“; Wordis tiitli
 4. **Kohtumiste kokkuvõte:** sisulised avaldused ja hankija väljaöeldu; ühele antud ja kõigile kättesaadavaks tehtud selgitus kuupäeva ja kanaliga; lisamaterjalid lisana.
 5. **Vastuste maatriks:** | Küsimus ja vastaja | Tsitaat, allikas ja kuupäev | Tõlgendus | Ärisaladus ja käsitlus |
 6. **Kokkuvõte** (kuni 120 sõna): ühised järeldused, lahkarvamused, puuduv teave.
-7. **Alusdokumenti minev oluline teave ja muudatuste jälg:** | Alusdokumendi punkt | Muudatus ja põhjendus | Aluseks olev vastus | Kes kinnitab |. Ainult oluline teave, ärisaladuseta (RHS § 10 lg 3¹); osalejate nimesid ei pea avaldama.
+7. **Tehnilise kirjelduse alusesse minev oluline teave ja muudatuste jälg:** | Punkt | Muudatus ja põhjendus | Aluseks olev vastus | Kes kinnitab |. Ainult oluline teave, ärisaladuseta (RHS § 10 lg 3¹); osalejate nimesid ei pea avaldama.
 8. **Pakkumistähtaeg:** mida rohkem olulist teavet osalejad said, seda pikem tähtaeg; piisav tähtaeg [hankija määrab], Kes kinnitab: jurist.
 9. **Kinnitamine ja säilitamine:** allkirjastab protokollija või vastutaja (väikese osalejate arvu korral ka osalejad); dokumendid ja salvestised säilitatakse soovituslikult vähemalt 3 aastat hankelepingu sõlmimisest.
 Sisemine ja avaldatav versioon on eraldi failid.
