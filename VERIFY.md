@@ -14,8 +14,8 @@ Only checks actually run for this release are listed. Older notes (Codex format,
 - Main instructions: 6 423 characters, 6 765 bytes (limit 8 000; 5 000 target not met, as in 0.9.x).
 - Manifest id, declarative agent id, capabilities (WebSearch, CodeInterpreter) and the six skill folders are unchanged.
 
-## Behaviour eval (Claude Code `claude -p --plugin-dir`, Sonnet, no web search, no file tools; one run per config, flips rerun)
-36 cases, 335 checks (code checks + one blind judge per case). Same eval set for both versions.
+## Behaviour eval (Claude Code `claude -p --plugin-dir`, Sonnet, no web search, no file tools)
+36 cases and 335 checks: code checks plus one judge per case. Both versions ran on the same eval set, once each. Flipped cases and the new behaviours were rerun.
 
 | Checks | v0.9.2 | v1.0.0 |
 |---|---|---|
@@ -24,9 +24,17 @@ Only checks actually run for this release are listed. Older notes (Codex format,
 | Cases changed for 1.0.0 (119) | 97 | 111 |
 | New 1.0.0 cases (63) | 42 | 61 |
 
-- The six unchanged cases that flipped were rerun twice on both versions: v0.9.2 103/114, v1.0.0 106/114. The drop in the unchanged cases is run-to-run noise, not a regression.
-- New cases: questions before the search, stated assumptions when the user does not answer, no "alusdokumentide mustand", short protocol by default with the full 9-section protocol on request, intro focus on market research.
-- Known remaining misses: workflow 2 sometimes packs several sub-questions into one numbered question; the full protocol can still add approvers or retention text that the notes did not contain.
+- **Flipped cases.** Six cases flipped (five unchanged, one changed). Each was rerun twice on both versions: v0.9.2 103/114, v1.0.0 106/114. The 145 → 141 single-run drop reads as run-to-run noise.
+- **New behaviours, 3 runs of v1.0.0.** Results are supported, not verified:
+  - Questions before the search: 3/3.
+  - Assumptions stated when the user does not answer: 3/3.
+  - Workflow 6 is never called "alusdokumentide mustand": 3/3.
+  - Short protocol by default, with Kontroll and the full version offered: 3/3.
+  - Intro names market research and supplier mapping first: code checks 3/3. The judge's wording check passed 1/3.
+- **Known misses:**
+  - When the user already listed requirements, workflow 2 still asks for "the most important requirement" (w2-it-juht-xtee, judge 0/3).
+  - Once out of three runs, the questions-only turn dropped "(2)" from the header.
+  - The full protocol on request can add retention or approver text that the notes did not contain (2/3 runs). This comes from the existing template.
 
 ## Not run for 1.0.0
 - `scripts/launch-check.sh` (needs a signed-in throwaway config).
