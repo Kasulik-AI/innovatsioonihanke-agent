@@ -18,4 +18,4 @@ run turu-ja-pakkujate-kaardistus "Kes pakub lahendusi nutikate prügikastide tä
 run turu-uuringu-lahteulesanne "Koosta turu-uuringu lähteülesanne ja kutse turuosalistele infopäevaks."
 run innovatsioonihanke-riskid "Tee meie innovatsioonihanke riskide tabel."
 run turu-uuringu-koondprotokoll "Mul on infopäeva märkmed kolmelt pakkujalt, tee koondprotokoll."
-run probleemipohine-hanke-alusdokument "Koosta probleemipõhise hanke alusdokumendi mustand."
+run probleemipohine-hanke-alusdokument "Koosta meie probleemi põhjal tehnilise kirjelduse alus."

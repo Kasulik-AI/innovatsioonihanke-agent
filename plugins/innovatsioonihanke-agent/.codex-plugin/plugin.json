@@ -1,7 +1,7 @@
 {
   "name": "innovatsioonihanke-agent",
-  "version": "0.9.2",
-  "description": "Innovatsioonihanke AI-agent: peajuhis ja kuus töövoo-oskust avaliku sektori innovatsioonihanke ettevalmistuseks (eesti keeles).",
+  "version": "1.0.0",
+  "description": "Innovatsioonihanke AI-agent: toetab eelkõige turu-uuringut ja pakkujate kaardistust enne probleemipõhist kirjeldust. Peajuhis ja kuus töövoo-oskust avaliku sektori innovatsioonihanke ettevalmistuseks (eesti keeles).",
   "author": {
     "name": "Pernimo Solutions OÜ / Kasulik AI"
   },
@@ -19,12 +19,12 @@
   "interface": {
     "displayName": "Innovatsioonihanke AI-agent",
     "shortDescription": "Innovatsioonihanke töövood",
-    "longDescription": "Peajuhis ja kuus töövoogu: probleemi sõnastamine, turu kaardistus, turu-uuringu lähteülesanne, riskid, koondprotokoll ja probleemipõhise hanke alusdokument. Agent koostab mustandeid, otsused teeb hankija.",
+    "longDescription": "Toetab eelkõige turu-uuringut ja pakkujate kaardistust enne probleemipõhist kirjeldust. Peajuhis ja kuus töövoogu: probleemi sõnastamine, turu ja lahenduste kaardistus, turu-uuringu lähteülesanne, riskid, koondprotokoll ja tehnilise kirjelduse alus. Agent koostab mustandeid, otsused teeb hankija.",
     "developerName": "Pernimo Solutions OÜ / Kasulik AI",
     "category": "Productivity",
     "defaultPrompt": [
+      "Kaardista turg ja pakkujad minu probleemile.",
       "Aita mul innovatsioonihanke probleem sõnastada.",
-      "Kaardista turg ja lahendused minu probleemile.",
       "Tee riskide tabel Exceli failina."
     ],
     "capabilities": [
@@ -33,7 +33,7 @@
       "Turu-uuringu lähteülesanne",
       "Riskide tabel",
       "Turu-uuringu koondprotokoll",
-      "Probleemipõhine hanke alusdokument"
+      "Tehnilise kirjelduse alus"
     ],
     "websiteURL": "https://github.com/Kasulik-AI/innovatsioonihanke-agent",
     "brandColor": "#0000F0",
