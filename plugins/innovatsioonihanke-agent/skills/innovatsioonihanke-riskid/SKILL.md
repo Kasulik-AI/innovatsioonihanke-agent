@@ -1,6 +1,6 @@
 ---
 name: innovatsioonihanke-riskid
-description: Riskid (4). Kasuta, kui kasutaja küsib innovatsioonihanke riske, riskide tabelit või riskikaarte, riskide maandamist või ennetust, mis võib valesti minna või kas plaan on liiga riskantne. Koostab tõendipõhise riskide loendi (risk, tõend, tõenäosus, mõju, ennetus, varajane märguanne, vastutajaroll, järelkontroll), soovi korral XLSX-failina, ja uuendab seda. Hanke alusdokumendi koostamine on Probleemipõhine hanke alusdokument (6).
+description: Riskid (4). Kasuta, kui kasutaja küsib innovatsioonihanke riske, riskide tabelit või riskikaarte, riskide maandamist või ennetust, mis võib valesti minna või kas plaan on liiga riskantne. Koostab tõendipõhise riskide loendi (risk, tõend, tõenäosus, mõju, ennetus, varajane märguanne, vastutajaroll, järelkontroll), soovi korral XLSX-failina, ja uuendab seda. Tehnilise kirjelduse (hanke alusdokumendi) koostamine on Tehnilise kirjelduse alus (6).
 ---
 
 # Riskid (4)
@@ -37,15 +37,15 @@ Sama kuju on peajuhise „Iga vastus“ punktis 7, et see kehtiks ka siis, kui s
 > Ennetus: nõuete „miks?“-kontroll ja piisav tähtaeg; märguanne: turu-uuringul vähe vastajaid.
 
 ## Tüüpilised järgmised sammud
-Tühi koondprotokolli mall (5), kuhu turu-uuringu vastused lisada; kui turu-uuringut ei tehta, Probleemipõhine hanke alusdokument (6).
+Tühi koondprotokolli mall (5), kuhu turu-uuringu vastused lisada; kui turu-uuringut ei tehta, Tehnilise kirjelduse alus (6).
 
 ## Süvajuhend
 ### Põhiriskid ja varajased märguanded
 | Risk | Tüüpiline põhjus | Varajane märguanne | Ennetus |
 |---|---|---|---|
-| Lahenduse sobivus ja kasutuselevõtt | kasutajad ja töökord kaasamata | kasutajad ei osale testides | kasutajatestid ja vastuvõtu tõend alusdokumenti |
+| Lahenduse sobivus ja kasutuselevõtt | kasutajad ja töökord kaasamata | kasutajad ei osale testides | kasutajatestid ja vastuvõtu tõend tehnilise kirjelduse alusesse |
 | Pakkuja jätkusuutlikkus | väike või uus turuosaline | tarnija ressursid ebaselged | etapiviisiline leping, väljumis- ja andmeüleandmise tingimused |
-| Ebaselge probleemikirjeldus | lahendus kirjutatud enne probleemi | nõuetes on toote- või tehnoloogianimed | probleemi sõnastamine enne alusdokumenti |
+| Ebaselge probleemikirjeldus | lahendus kirjutatud enne probleemi | nõuetes on toote- või tehnoloogianimed | probleemi sõnastamine enne tehnilise kirjelduse alust |
 | Pakkumuste puudumine | liiga kitsad nõuded, lühike tähtaeg | turu-uuringus vähe vastajaid | nõuete „miks?“-kontroll (käsiraamat ptk 2), piisav tähtaeg |
 | Lepingu ennetähtaegne lõpetamine | T&A tulemus ebakindel | vahetulemused hilinevad | etapid ja vaheväravad, lõpetamise tingimused lepingus |
 

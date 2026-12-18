@@ -1,8 +1,8 @@
 # Innovatsioonihanke AI-agent
 
-Avatud (Apache-2.0) oskuste pakett, mis aitab avaliku sektori spetsialistil ette valmistada innovatsioonihanget: probleemi sõnastamisest turu-uuringu ja riskideni ning probleemipõhise hanke alusdokumendi mustandini. Agent koostab mustandeid, otsused teeb hankija, õigusküsimused kinnitab jurist.
+Avatud (Apache-2.0) oskuste pakett, mis aitab avaliku sektori spetsialistil ette valmistada innovatsioonihanget. Eelkõige toetab see turu-uuringut ja pakkujate kaardistust enne probleemipõhist kirjeldust: probleemi sõnastamisest turu-uuringu ja riskideni ning tehnilise kirjelduse aluseni, mis annab vajaduse suuna ja jätab ruumi uuenduslikele pakkumustele. Agent koostab mustandeid, otsused teeb hankija, õigusküsimused kinnitab jurist.
 
-Üks sisu, kolm paigaldusviisi. Praegune versioon: **0.9.2**.
+Üks sisu, kolm paigaldusviisi. Praegune versioon: **1.0.0**.
 
 ## Kellele
 
@@ -16,11 +16,11 @@ Seitse oskust (`plugins/innovatsioonihanke-agent/skills/`):
 |---|---|
 | `innovatsioonihanke-peajuhis` | töövoogude järjekord, vastuse kuju, tähised, Kontrolli plokk |
 | `probleemi-sonastamine` | 1. probleem ilma etteantud lahenduseta |
-| `turu-ja-pakkujate-kaardistus` | 2. allikapõhine turukaardistus riikide kaupa |
+| `turu-ja-pakkujate-kaardistus` | 2. 2–3 täpsustavat küsimust, siis allikapõhine turukaardistus riikide kaupa |
 | `turu-uuringu-lahteulesanne` | 3. lähteülesanne ja lühike küsimustik |
 | `innovatsioonihanke-riskid` | 4. tõendipõhine riskide tabel |
-| `turu-uuringu-koondprotokoll` | 5. tegelike vastuste koondamine |
-| `probleemipohine-hanke-alusdokument` | 6. alusdokumendi mustand |
+| `turu-uuringu-koondprotokoll` | 5. tegelike vastuste koondamine (vaikimisi lühivorm, täisprotokoll palvel) |
+| `probleemipohine-hanke-alusdokument` | 6. tehnilise kirjelduse alus: vajaduse suund ja funktsionaalne kirjeldus |
 
 Põhireeglid: ei leiuta nimesid, hindu ega turuosaliste vastuseid; puuduv info märgitakse `[hankija määrab]`, `[kontrollimata]` või `[täitmata]`; õigusväited kannavad rida „Kes kinnitab:“; iga tulemuse järel on lühike Kontroll.
 

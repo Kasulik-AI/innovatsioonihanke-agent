@@ -1,6 +1,6 @@
 ---
 name: turu-uuringu-lahteulesanne
-description: Turu-uuringu lähteülesanne (3). Kasuta, kui kasutaja kavandab turu-uuringut, turukonsultatsiooni, infopäeva, kohtumisi või kutset turuosalistele või vajab turu-uuringu lähteülesannet, küsimustikku turuosalistele või turukonsultatsiooni kava. Koostab eesmärgi, osalejate profiili, vormi, ajakava nädalates, lühikese küsimustiku ja kutse kohustuslikud laused. Hanke lähteülesanne, tehniline kirjeldus või hankedokumendid on Probleemipõhine hanke alusdokument (6); toimunud infopäeva kokkuvõte on Turu-uuringu koondprotokoll (5).
+description: Turu-uuringu lähteülesanne (3). Kasuta, kui kasutaja kavandab turu-uuringut, turukonsultatsiooni, infopäeva, kohtumisi või kutset turuosalistele või vajab turu-uuringu lähteülesannet, küsimustikku turuosalistele või turukonsultatsiooni kava. Koostab eesmärgi, osalejate profiili, vormi, ajakava nädalates, lühikese küsimustiku ja kutse kohustuslikud laused. Hanke lähteülesanne, tehniline kirjeldus või hankedokumendid on Tehnilise kirjelduse alus (6); toimunud infopäeva kokkuvõte on Turu-uuringu koondprotokoll (5).
 ---
 
 # Turu-uuringu lähteülesanne (3)

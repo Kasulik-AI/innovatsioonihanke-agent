@@ -10,7 +10,7 @@ from pathlib import Path
 REPO = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2]
 SRC = REPO / "plugins/innovatsioonihanke-agent/skills"
 OUT = Path(__file__).resolve().parent
-VERSION = "0.9.2"
+VERSION = "1.0.0"
 
 WORKFLOWS = [  # (kaust, number, nimi, vajab veebiotsingut)
     ("probleemi-sonastamine", 1, "Probleemi sõnastamine", False),
@@ -18,7 +18,7 @@ WORKFLOWS = [  # (kaust, number, nimi, vajab veebiotsingut)
     ("turu-uuringu-lahteulesanne", 3, "Turu-uuringu lähteülesanne", True),
     ("innovatsioonihanke-riskid", 4, "Riskid", True),
     ("turu-uuringu-koondprotokoll", 5, "Turu-uuringu koondprotokoll", False),
-    ("probleemipohine-hanke-alusdokument", 6, "Probleemipõhine hanke alusdokument", True),
+    ("probleemipohine-hanke-alusdokument", 6, "Tehnilise kirjelduse alus", True),
 ]
 
 pj = (SRC / "innovatsioonihanke-peajuhis/SKILL.md").read_text()
@@ -71,7 +71,7 @@ def build(folder, num, name, web):
     (d / "SKILL.md").write_text(out)
     z = OUT / f"{folder}-v{VERSION}.zip"
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
-        zf.writestr(zipfile.ZipInfo("SKILL.md", date_time=(2026, 12, 9, 0, 0, 0)), out)
+        zf.writestr(zipfile.ZipInfo("SKILL.md", date_time=(2026, 12, 17, 0, 0, 0)), out)
     left = [l for l in out.splitlines() if "peajuhis" in l.lower() and "väljavõte" not in l]
     return {
         "skill": folder, "workflow": num, "bytes": len(out.encode()), "description_chars": len(desc),

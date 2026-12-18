@@ -1,7 +1,7 @@
 {
   "name": "innovatsioonihanke-agent",
-  "version": "0.9.2",
-  "description": "Innovatsioonihanke AI-agent: peajuhis ja kuus töövoo-oskust avaliku sektori innovatsioonihanke ettevalmistuseks (eesti keeles).",
+  "version": "1.0.0",
+  "description": "Innovatsioonihanke AI-agent: toetab eelkõige turu-uuringut ja pakkujate kaardistust enne probleemipõhist kirjeldust. Peajuhis ja kuus töövoo-oskust avaliku sektori innovatsioonihanke ettevalmistuseks (eesti keeles).",
   "author": {
     "name": "Pernimo Solutions OÜ / Kasulik AI"
   },

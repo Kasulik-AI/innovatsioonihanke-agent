@@ -2,6 +2,17 @@
 
 Versioonid järgivad semantilist versioonimist. Kõik platvormid (Claude, OpenAI, Copilot) kannavad sama versiooninumbrit.
 
+## 1.0.0 (17.12.2026)
+
+Esimene täisversioon. Muudatused põhinevad pilootasutuste testimise tagasisidel. Uusi EIS-i, RHS-i ega Euroopa Komisjoni väiteid ei lisatud.
+
+- 6. töövoo uus nimi on **„Tehnilise kirjelduse alus“** (oli „Probleemipõhine hanke alusdokument“). Tulemus annab vajaduse suuna ja funktsionaalse tehnilise kirjelduse, mis jätab ruumi uuenduslikele pakkumustele. Agent ei nimeta seda hanke alusdokumendiks ega alusdokumentide mustandiks. Oskuse tehniline nimi `probleemipohine-hanke-alusdokument` jääb samaks, et paigaldused ja lingid ei katkeks.
+- Turu ja lahenduste kaardistus (2) loeb enne otsingut vestluse läbi ja küsib ainult puuduvat: eelarve või ulatus, maht või kasutajad, nõuded (0–3 lühikest küsimust). Kui kõik on teada, ei küsi agent midagi, kirjutab rea „Eeldused/teada: …“ ja otsib. Kui kasutaja ei vasta või ütleb „edasi“, kirjutab agent eeldused välja ja jätkab. Sama reegel on Copiloti põhijuhistes. Probleemi sõnastamise (1) küsimused jäävad samaks.
+- Fookus: kirjeldused ja juhised ütlevad, et agent toetab eelkõige turu-uuringut ja pakkujate kaardistust enne probleemipõhist kirjeldust. Töövood ja nende järjekord on samad.
+- Turu-uuringu koondprotokoll (5) on vaikimisi lühivorm, umbes üks ekraanitäis. Selles on leiud vastaja kaupa, lahkarvamused, puuduv teave, tehnilise kirjelduse alusesse minev teave ja otsustuspunktid. Täisprotokoll üheksa jaotisega tuleb palvel või failina. Lühivorm ütleb, mis on täisversioonis lisaks.
+- Copilot: põhiversiooni ZIP ja kuus isiklikku oskust on ehitatud uuesti versioonina 1.0.0. Vestlusalgataja „Hanke alusdokument“ asendati algatajaga „Tehnilise kirjelduse alus“. Põhijuhised on 6 493 märki (piir 8 000).
+- Uuendamine 0.9.x pealt: Copiloti agendi uus ZIP ja kuus isiklikku oskust tuleb uuesti paigaldada (vt `copilot/README.md` ja `copilot/oskused/README.md`).
+
 ## 0.9.2 (10.12.2026)
 
 Oskuste kvaliteedivoor. Testitud 31 stsenaariumi ja 258 kontrolliga (sh Copiloti plugina viimistlemise testlaused): kontrollide täitmine 87,6% → 96,1%, pimevõrdluses eelistati uue versiooni vastust v0.9.1-le 71% juhtudest. Uusi EIS-i, RHS-i ega Euroopa Komisjoni väiteid ei lisatud, kõik viited ja URL-id on samad mis v0.9.1-s.
